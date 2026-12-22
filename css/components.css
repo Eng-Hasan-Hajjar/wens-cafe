@@ -1,0 +1,22 @@
+/* Reusable interface components. */
+.eyebrow { font-size: .83rem; font-weight: 700; color: var(--gold-deep); display: flex; align-items: center; gap: 8px; }
+.gold-dot { display: inline-block; width: 7px; height: 7px; background: currentColor; transform: rotate(45deg); flex-shrink: 0; }
+.button {
+  display: inline-flex; justify-content: center; align-items: center; gap: 13px;
+  border-radius: 9px; padding: 12px 23px; min-height: 50px; border: 1px solid transparent;
+  font-weight: 700; font-size: .9rem; line-height: 1.65; transition: background .2s, color .2s, transform .2s;
+}
+.button:hover { transform: translateY(-2px); }
+.button-primary { background: var(--gold); color: #241912; }
+.button-primary:hover { background: var(--gold-light); }
+.button-outline { background: transparent; color: var(--gold-light); border-color: #b6966a; }
+.button-outline:hover { background: #ffffff12; }
+.button-small { background: var(--dark); color: var(--white); min-height: 40px; padding: 8px 18px; }
+.text-link { color: var(--gold-deep); font-weight: 700; font-size: .88rem; display: inline-flex; align-items: center; gap: 9px; border-block-end: 1px solid currentColor; padding-block-end: 3px; }
+.text-link:hover { color: var(--ink); }
+.back-to-top {
+  position: fixed; inset-inline-end: 24px; inset-block-end: 24px; z-index: 10;
+  width: 48px; height: 48px; border: 1px solid var(--gold); border-radius: 50%;
+  background: var(--dark); color: var(--gold-light); font-size: 1.5rem;
+  box-shadow: 0 6px 24px #0003;
+}

@@ -1,0 +1,31 @@
+{
+  "categories": [
+    { "id": "coffee", "label": "القهوة" },
+    { "id": "tea", "label": "الشاي والأعشاب" },
+    { "id": "winter", "label": "مشروبات شتوية" },
+    { "id": "cold", "label": "مشروبات باردة" }
+  ],
+  "items": [
+    { "name": "قهوة إكسبريس", "category": "coffee" },
+    { "name": "كابتشينو بالبندق", "category": "coffee" },
+    { "name": "كابتشينو إيطالي", "category": "coffee" },
+    { "name": "قهوة V60", "category": "coffee" },
+    { "name": "قهوة مصري", "category": "coffee" },
+    { "name": "قهوة عربي", "category": "coffee" },
+    { "name": "قهوة غولد", "category": "coffee" },
+    { "name": "شاي", "category": "tea" },
+    { "name": "شاي أحمر", "category": "tea" },
+    { "name": "شاي أخضر", "category": "tea" },
+    { "name": "شاي كرك", "category": "tea" },
+    { "name": "زهورات", "category": "tea" },
+    { "name": "زنجبيل وليمون", "category": "tea" },
+    { "name": "كمون وليمون", "category": "tea" },
+    { "name": "3 بواحد 3", "category": "winter" },
+    { "name": "2 بواحد 2", "category": "winter" },
+    { "name": "ميلو", "category": "winter" },
+    { "name": "مسكي", "category": "winter" },
+    { "name": "مسكي بلا سكر", "category": "winter" },
+    { "name": "هوت شوكلات", "category": "winter" },
+    { "name": "مشروبات باردة", "category": "cold", "note": "تُستفسر النكهات المتاحة في الكافيه." }
+  ]
+}

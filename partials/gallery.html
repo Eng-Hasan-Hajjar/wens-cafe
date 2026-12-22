@@ -1,0 +1,38 @@
+<section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow"><span class="gold-dot"></span> من داخل المكان</p>
+        <h2 id="gallery-title">لحظات من ونس.</h2>
+        <p>تصفّح صور الكافيه ومشروباته.</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <a class="gallery-item gallery-wide" href="images/cafe-interior.webp" data-gallery data-caption="جلسات الكافيه">
+        <img src="images/cafe-interior.webp" width="2048" height="1152" alt="الطاولات والجلسات داخل ونس كافيه" loading="lazy">
+        <span>جلسات الكافيه <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="gallery-item" href="images/cold-drinks.webp" data-gallery data-caption="مشروبات باردة">
+        <img src="images/cold-drinks.webp" width="1086" height="1600" alt="مشروبات باردة من ونس" loading="lazy">
+        <span>مشروبات باردة <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="gallery-item" href="images/brand-poster.webp" data-gallery data-caption="هوية ونس">
+        <img src="images/brand-poster.webp" width="900" height="1600" alt="ملصق ونس كافيه بالهوية الذهبية" loading="lazy">
+        <span>هوية ونس <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+    <div class="service-notice">
+      <span>خدمات المكان</span>
+      <p>تتوفر الأرجيلة للبالغين وفق الأنظمة المحلية. التدخين مضر بالصحة.</p>
+    </div>
+    <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-caption">
+      <button class="dialog-close" type="button" aria-label="إغلاق الصورة">×</button>
+      <img id="gallery-image" alt="">
+      <div class="dialog-bar">
+        <button class="dialog-nav" type="button" data-gallery-step="-1" aria-label="الصورة السابقة">→</button>
+        <p id="gallery-caption"></p>
+        <button class="dialog-nav" type="button" data-gallery-step="1" aria-label="الصورة التالية">←</button>
+      </div>
+    </dialog>
+  </div>
+</section>

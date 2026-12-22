@@ -1,0 +1,33 @@
+<section id="menu" class="section menu-section" aria-labelledby="menu-title">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow"><span class="gold-dot"></span> قائمة ونس</p>
+        <h2 id="menu-title">على مزاجك اليوم.</h2>
+        <p>اكتشف مشروباتنا الشتوية والمشروبات الباردة.</p>
+      </div>
+      <a href="images/winter-menu.webp" class="text-link" target="_blank" rel="noopener">صورة القائمة الأصلية <span aria-hidden="true">↖</span></a>
+    </div>
+    <div class="menu-controls" id="menu-controls" hidden>
+      <div class="filters" role="group" aria-label="تصنيف المشروبات">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">الكل</button>
+        <!-- menu:filters -->
+      </div>
+      <div class="search-box">
+        <label class="sr-only" for="menu-search">ابحث عن مشروب</label>
+        <span aria-hidden="true">⌕</span>
+        <input id="menu-search" type="search" placeholder="ابحث عن مشروب..." autocomplete="off">
+      </div>
+    </div>
+    <p id="menu-status" class="menu-status" role="status" aria-live="polite" hidden></p>
+    <div class="menu-grid" id="menu-grid">
+      <!-- menu:items -->
+    </div>
+    <div id="menu-empty" class="empty-state" hidden>
+      <strong>لم نعثر على مشروب مطابق.</strong>
+      <p>جرّب كلمة بحث أخرى أو تصنيفاً مختلفاً.</p>
+      <button type="button" id="reset-menu" class="button button-small">عرض جميع المشروبات</button>
+    </div>
+    <p class="menu-note">تُحدّث الأسعار والأصناف حسب توفرها في الكافيه. تُستفسر الأسعار عند الزيارة.</p>
+  </div>
+</section>
