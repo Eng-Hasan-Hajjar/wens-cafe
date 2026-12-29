@@ -1,6 +1,6 @@
 {
   "name": "wens-cafe",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "description": "Static Arabic website for Wens Cafe, built with vanilla HTML, CSS and JavaScript.",

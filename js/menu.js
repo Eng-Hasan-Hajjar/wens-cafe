@@ -22,15 +22,22 @@
       .trim();
   }
 
-  function render() {
+  function render(animate = false) {
     const query = normalize(search.value);
     let count = 0;
     for (const item of items) {
       const matchesCategory = selectedCategory === 'all' || item.dataset.category === selectedCategory;
       const matchesSearch = normalize(item.dataset.name).includes(query);
       const visible = matchesCategory && matchesSearch;
+      item.classList.remove('menu-enter');
       item.hidden = !visible;
-      if (visible) count++;
+      if (visible) {
+        if (animate) {
+          item.style.setProperty('--item-delay', Math.min(count * 25, 200) + 'ms');
+          item.classList.add('menu-enter');
+        }
+        count++;
+      }
     }
     filters.forEach((button) => {
       const active = button.dataset.filter === selectedCategory;
@@ -43,13 +50,13 @@
 
   filters.forEach((button) => button.addEventListener('click', () => {
     selectedCategory = button.dataset.filter;
-    render();
+    render(true);
   }));
-  search.addEventListener('input', render);
+  search.addEventListener('input', () => render());
   reset.addEventListener('click', () => {
     selectedCategory = 'all';
     search.value = '';
-    render();
+    render(true);
     search.focus();
   });
 

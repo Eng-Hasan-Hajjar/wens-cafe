@@ -4,12 +4,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ونس كافيه بجوار جامعة ماري؛ تعرف على قائمة المشروبات وصور المكان وطريقة الوصول.">
-  <meta name="theme-color" content="#251a14">
-  <meta property="og:title" content="ونس كافيه | Wens Cafe">
+  <meta name="description" content="ونس كافيه أمام جامعة ماري الخاصة. تعرّف على المشروبات والجلسات وطريقة الوصول والتواصل مع إدارة الكافيه.">
+  <meta name="theme-color" content="#183c32">
+  <meta property="og:title" content="ونس كافيه | Wens Café">
   <meta property="og:description" content="قهوتك، وناسك، وأحلى ونس.">
   <meta property="og:type" content="website">
-  <title>ونس كافيه | Wens Cafe</title>
+  <meta property="og:image" content="https://eng-hasan-hajjar.github.io/wens-cafe/images/coffee-editorial.webp">
+  <title>ونس كافيه | Wens Café</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preload" href="fonts/NotoSansArabic-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/base.css">
@@ -17,19 +18,22 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/motion.css">
   <script src="js/navigation.js" defer></script>
   <script src="js/menu.js" defer></script>
   <script src="js/gallery.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/motion.js" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">انتقل إلى المحتوى</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <!-- Begin header -->
 <header class="site-header">
   <div class="container header-inner">
     <a href="#home" class="brand" aria-label="ونس كافيه، الصفحة الرئيسية">
       <img src="images/favicon.svg" width="54" height="54" alt="">
-      <span class="brand-name">ونس كافيه <small lang="en" dir="ltr">WENS CAFE</small></span>
+      <span class="brand-name">ونس كافيه <small lang="en" dir="ltr">WENS CAFÉ</small></span>
     </a>
     <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav" hidden>
       <span></span><span></span><span></span>
@@ -39,7 +43,8 @@
       <a href="#about">عن ونس</a>
       <a href="#menu">المشروبات</a>
       <a href="#gallery">الصور</a>
-      <a href="#location" class="nav-visit">موقعنا <span aria-hidden="true">↖</span></a>
+      <a href="#location">موقعنا</a>
+      <a class="nav-visit" href="tel:+447883825047">اتصل بنا <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
@@ -49,45 +54,43 @@
 <section id="home" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="gold-dot"></span> بجوار جامعة ماري الخاصة</p>
-      <h1 id="hero-title">قهوتك، وناسك،<br><span>وأحلى ونس.</span></h1>
-      <p class="hero-description">استراحة صغيرة من يومك الجامعي، مشروب تحبّه، ولقاءات تجمعك بأصحابك. أهلاً بك في ونس كافيه.</p>
-      <div class="hero-actions">
-        <a href="#menu" class="button button-primary">تصفّح القائمة <span aria-hidden="true">←</span></a>
+      <p class="eyebrow hero-reveal"><span class="gold-dot"></span> أمام جامعة ماري الخاصة</p>
+      <h1 id="hero-title" class="hero-reveal">قهوتك، وناسك،<br><span>وأحلى ونس.</span></h1>
+      <p class="hero-description hero-reveal">بين محاضرة وأخرى، أو في نهاية يوم طويل؛ خذ استراحة مع مشروبك المفضّل ورفقة الأصدقاء.</p>
+      <div class="hero-actions hero-reveal">
+        <a href="#menu" class="button button-primary">استكشف المشروبات <span aria-hidden="true">←</span></a>
         <a href="#location" class="button button-outline">كيف تصل إلينا؟</a>
       </div>
-      <div class="hero-details">
-        <span><span aria-hidden="true">✦</span> قهوة ومشروبات ساخنة</span>
-        <span><span aria-hidden="true">✦</span> مشروبات باردة</span>
-        <span><span aria-hidden="true">✦</span> جلسات للأصدقاء</span>
+      <div class="hero-details hero-reveal">
+        <span><i aria-hidden="true">✦</i> قهوة</span>
+        <span><i aria-hidden="true">✦</i> مشروبات منعشة</span>
+        <span><i aria-hidden="true">✦</i> جلسات للأصدقاء</span>
       </div>
     </div>
     <figure class="hero-visual">
       <div class="hero-photo">
-        <img src="images/cold-drinks.webp" alt="مشروبان باردان يحملان شعار ونس كافيه أمام ركن تحضير المشروبات" width="1086" height="1600" fetchpriority="high">
+        <img src="images/coffee-editorial.webp" alt="صورة دعائية توضيحية لفنجان قهوة لاتيه على طاولة خشبية" width="1024" height="1280" fetchpriority="high">
       </div>
-      <figcaption class="hero-photo-note">
-        <span class="mini-mark">W</span>
-        <span><strong>من قلب ونس</strong><small>صور حقيقية من الكافيه</small></span>
-      </figcaption>
-      <span class="hero-decoration" aria-hidden="true"></span>
+      <figcaption class="hero-photo-note">صورة دعائية توضيحية</figcaption>
+      <div class="hero-seal" aria-hidden="true"><span>WENS</span><strong>وَنَس</strong><small>CAFÉ</small></div>
     </figure>
   </div>
+  <a href="#about" class="hero-scroll" aria-label="تابع إلى قسم عن ونس"><span aria-hidden="true">↓</span></a>
 </section>
 <!-- End hero -->
     <!-- Begin about -->
 <section id="about" class="section about-section" aria-labelledby="about-title">
   <div class="container about-grid">
-    <div class="about-photo">
+    <div class="about-photo" data-reveal="right">
       <img src="images/cafe-interior.webp" alt="جلسات ونس كافيه والطاولات والكراسي داخل المكان" width="2048" height="1152" loading="lazy">
-      <span class="photo-tag">جلسات ونس كافيه</span>
+      <span class="photo-tag"><span class="gold-dot"></span> من داخل الكافيه</span>
     </div>
-    <div class="about-copy">
+    <div class="about-copy" data-reveal="left">
       <p class="eyebrow"><span class="gold-dot"></span> عن ونس</p>
-      <h2 id="about-title">مكان قريب،<br>ووقت حلو.</h2>
+      <h2 id="about-title">استراحة بطعم<br><em>الونس.</em></h2>
       <p>يقع ونس كافيه أمام جامعة ماري الخاصة، ليكون مكاناً مناسباً لاستراحة الطلاب واللقاءات الودية بين المحاضرات.</p>
-      <p>من فنجان القهوة إلى المشروبات الشتوية والمنعشة، تعرّف على القائمة واختر مشروبك المفضل.</p>
-      <a href="#gallery" class="text-link">اكتشف المكان <span aria-hidden="true">←</span></a>
+      <p>من فنجان القهوة إلى المشروبات الشتوية والمنعشة، اختر ما يناسب مزاجك واقضِ وقتاً مع من تحب.</p>
+      <a href="#gallery" class="text-link">تعرّف على المكان <span aria-hidden="true">←</span></a>
     </div>
   </div>
 </section>
@@ -95,13 +98,20 @@
     <!-- Begin menu -->
 <section id="menu" class="section menu-section" aria-labelledby="menu-title">
   <div class="container">
-    <div class="section-heading">
+    <div class="section-heading" data-reveal="up">
       <div>
         <p class="eyebrow"><span class="gold-dot"></span> قائمة ونس</p>
-        <h2 id="menu-title">على مزاجك اليوم.</h2>
-        <p>اكتشف مشروباتنا الشتوية والمشروبات الباردة.</p>
+        <h2 id="menu-title">لكل مزاج مشروب.</h2>
+        <p>قهوة دافئة أو مشروب منعش؟ اختر ما تحب.</p>
       </div>
-      <a href="images/winter-menu.webp" class="text-link" target="_blank" rel="noopener">صورة القائمة الأصلية <span aria-hidden="true">↖</span></a>
+      <a href="images/winter-menu.webp" class="text-link" target="_blank" rel="noopener noreferrer">القائمة الأصلية <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="menu-feature" data-reveal="up">
+      <div>
+        <h3>قهوة، شاي، ومشروبات باردة.</h3>
+        <p>استعرض القائمة كاملة أو ابحث عن مشروبك المفضّل.</p>
+      </div>
+      <figure><img src="images/iced-editorial.webp" alt="صورة دعائية توضيحية لمشروبات مثلجة" width="1024" height="1280" loading="lazy"><figcaption>صورة دعائية توضيحية</figcaption></figure>
     </div>
     <div class="menu-controls" id="menu-controls" hidden>
       <div class="filters" role="group" aria-label="تصنيف المشروبات">
@@ -230,35 +240,35 @@
       <p>جرّب كلمة بحث أخرى أو تصنيفاً مختلفاً.</p>
       <button type="button" id="reset-menu" class="button button-small">عرض جميع المشروبات</button>
     </div>
-    <p class="menu-note">تُحدّث الأسعار والأصناف حسب توفرها في الكافيه. تُستفسر الأسعار عند الزيارة.</p>
+    <p class="menu-note">تُستفسر الأسعار والنكهات المتاحة لدى إدارة الكافيه. <a href="tel:+447883825047">تواصل معنا ←</a></p>
   </div>
 </section>
 <!-- End menu -->
     <!-- Begin gallery -->
 <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
   <div class="container">
-    <div class="section-heading">
+    <div class="section-heading" data-reveal="up">
       <div>
-        <p class="eyebrow"><span class="gold-dot"></span> من داخل المكان</p>
+        <p class="eyebrow"><span class="gold-dot"></span> صور حقيقية من الكافيه</p>
         <h2 id="gallery-title">لحظات من ونس.</h2>
-        <p>تصفّح صور الكافيه ومشروباته.</p>
+        <p>تصفّح صور المكان ومشروباته، واضغط على الصورة لتكبيرها.</p>
       </div>
     </div>
     <div class="gallery-grid">
-      <a class="gallery-item gallery-wide" href="images/cafe-interior.webp" data-gallery data-caption="جلسات الكافيه">
+      <a class="gallery-item gallery-wide" href="images/cafe-interior.webp" data-gallery data-caption="جلسات الكافيه" data-reveal="right">
         <img src="images/cafe-interior.webp" width="2048" height="1152" alt="الطاولات والجلسات داخل ونس كافيه" loading="lazy">
         <span>جلسات الكافيه <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="gallery-item" href="images/cold-drinks.webp" data-gallery data-caption="مشروبات باردة">
+      <a class="gallery-item" href="images/cold-drinks.webp" data-gallery data-caption="مشروبات باردة" data-reveal="up">
         <img src="images/cold-drinks.webp" width="1086" height="1600" alt="مشروبات باردة من ونس" loading="lazy">
         <span>مشروبات باردة <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="gallery-item" href="images/brand-poster.webp" data-gallery data-caption="هوية ونس">
-        <img src="images/brand-poster.webp" width="900" height="1600" alt="ملصق ونس كافيه بالهوية الذهبية" loading="lazy">
-        <span>هوية ونس <span aria-hidden="true">↗</span></span>
+      <a class="gallery-item" href="images/brand-poster.webp" data-gallery data-caption="الملصق الأصلي" data-reveal="left">
+        <img src="images/brand-poster.webp" width="900" height="1600" alt="ملصق ونس كافيه الأصلي" loading="lazy">
+        <span>الملصق الأصلي <span aria-hidden="true">↗</span></span>
       </a>
     </div>
-    <div class="service-notice">
+    <div class="service-notice" data-reveal="up">
       <span>خدمات المكان</span>
       <p>تتوفر الأرجيلة للبالغين وفق الأنظمة المحلية. التدخين مضر بالصحة.</p>
     </div>
@@ -276,21 +286,23 @@
 <!-- End gallery -->
     <!-- Begin location -->
 <section id="location" class="section location-section" aria-labelledby="location-title">
-  <div class="container">
-    <div class="location-panel">
-      <div class="location-copy">
-        <p class="eyebrow"><span class="gold-dot"></span> بانتظار زيارتك</p>
-        <h2 id="location-title">موعدنا في ونس.</h2>
-        <p>أمام باب جامعة ماري الخاصة.</p>
-        <p class="location-note">يمكنك البحث عن الجامعة عبر الخرائط. سيُضاف رابط موقع الكافيه الدقيق بعد اعتماده.</p>
-        <!-- TODO: Replace this search URL with the confirmed café map pin. -->
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+%D9%85%D8%A7%D8%B1%D9%8A+%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9+%D8%B3%D9%88%D8%B1%D9%8A%D8%A7" target="_blank" rel="noopener noreferrer" class="button button-primary">البحث على الخرائط <span aria-hidden="true">↖</span></a>
+  <div class="container location-panel">
+    <div class="location-copy" data-reveal="right">
+      <p class="eyebrow"><span class="gold-dot"></span> موقعنا وتواصل معنا</p>
+      <h2 id="location-title">الونس أقرب مما تتخيّل.</h2>
+      <p>أمام جامعة ماري الخاصة، مقابل النقطة المحددة في رابط الخرائط مباشرةً.</p>
+      <div class="contact-info">
+        <div><span>صاحب الكافيه ومديره</span><strong>أب ماهر</strong></div>
+        <div><span>للاستفسار والتواصل</span><a class="phone-number" href="tel:+447883825047" dir="ltr">+44 7883 825047</a></div>
       </div>
-      <div class="location-art" aria-label="العنوان الوصفي: أمام باب جامعة ماري الخاصة">
-        <div class="location-icon" aria-hidden="true"><span></span></div>
-        <strong>ونس كافيه</strong>
-        <span>أمام باب جامعة ماري</span>
+      <div class="location-actions">
+        <a href="https://maps.app.goo.gl/MUrcTaQNCjRfu8Rx5?g_st=aw" target="_blank" rel="noopener noreferrer" class="button button-primary">الخريطة – المعلم المقابل <span aria-hidden="true">↗</span></a>
+        <a href="tel:+447883825047" class="button button-outline">اتصل بنا <span aria-hidden="true">↗</span></a>
       </div>
+    </div>
+    <div class="location-art" data-reveal="left">
+      <img src="images/cafe-interior.webp" alt="صورة حقيقية لجلسات ونس كافيه" width="2048" height="1152" loading="lazy">
+      <div class="location-art-label"><strong>نلتقي في ونس.</strong><span>أهلاً وسهلاً بكم</span></div>
     </div>
   </div>
 </section>
@@ -300,9 +312,10 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <a href="#home" class="brand" aria-label="العودة إلى الرئيسية">
-      <img src="images/favicon.svg" width="46" height="46" alt="">
-      <span class="brand-name">ونس كافيه <small lang="en" dir="ltr">WENS CAFE</small></span>
+      <img src="images/favicon.svg" width="48" height="48" alt="">
+      <span class="brand-name">ونس كافيه <small lang="en" dir="ltr">WENS CAFÉ</small></span>
     </a>
+    <a href="tel:+447883825047" class="footer-phone" dir="ltr">+44 7883 825047</a>
     <p>© <span id="current-year">2026</span> ونس كافيه. جميع الحقوق محفوظة.</p>
     <p class="credit">تصميم وتطوير: المهندس حسن حجّار</p>
   </div>

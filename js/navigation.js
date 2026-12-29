@@ -12,6 +12,7 @@
     toggle.setAttribute('aria-expanded', String(isOpen));
     toggle.setAttribute('aria-label', isOpen ? 'إغلاق القائمة' : 'فتح القائمة');
     nav.hidden = mobile.matches && !isOpen;
+    nav.classList.toggle('mobile-enter', mobile.matches && isOpen);
   }
 
   function syncLayout() {
